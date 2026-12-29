@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://turboev.github.io/dr-alexkab/sitemap.xml
